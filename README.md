@@ -10,9 +10,9 @@
   performance, and exceptional user experiences.
 </p>
 
-<p align="center">
+<!-- <p align="center">
   <img src="https://komarev.com/ghpvc/?username=iXZed026&label=Profile%20Views&color=5c6bc0&style=flat" alt="Profile views" />
-</p>
+</p> -->
 
 ---
 
