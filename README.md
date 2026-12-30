@@ -10,6 +10,10 @@
   performance, and exceptional user experiences.
 </p>
 
+<p align="center">
+  Official portfolio: <a href="https://danyal-lotfi-dev-portfolio.vercel.app/en">English</a> · <a href="https://danyal-lotfi-dev-portfolio.vercel.app/fa" lang="fa">فارسی</a>
+</p>
+
 <!-- <p align="center">
   <img src="https://komarev.com/ghpvc/?username=iXZed026&label=Profile%20Views&color=5c6bc0&style=flat" alt="Profile views" />
 </p> -->
